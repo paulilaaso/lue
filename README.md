@@ -220,6 +220,7 @@ lue -m 3 path/to/your/book.epub
 - **Click** - Jump to sentence
 - **Scroll** - Navigate content  
 - **Progress bar click** - Jump to position
+- **Bottom bar (Full mode)** - Click to pause or resume playback, move between sentences or paragraphs, scroll, or quit.
 
 ## Customize
 
